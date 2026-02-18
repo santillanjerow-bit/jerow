@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jerow Santillan - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #121212;
+            margin: 0;
+            color: #e0e0e0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6b5b95, #feb236);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #f0f0f0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: #1e1e1e;
+            padding: 25px 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.7);
+        }
+
+        h2 {
+            color: #feb236;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #feb236;
+            padding-bottom: 5px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: linear-gradient(135deg, #6b5b95, #feb236);
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .skill:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+        }
+
+        .project {
+            margin-bottom: 15px;
+        }
+
+        .project h3 {
+            color: #feb236;
+            margin-bottom: 5px;
+        }
+
+        .contact li {
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #6b5b95;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #feb236;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1a1a1a;
+            color: #feb236;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.5);
+        }
+
+        @media (max-width: 600px) {
+            .skills {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jerow Santillan</h1>
+        <p>BSIT 3rd Year Student </p>
+    </header>
+
+    <div class="container">
+        <section id="objective">
+            <h2>Career Objective</h2>
+            <p>
+                To develop my skills in Networking and Hardware, providing efficient IT solutions, and contributing to the smooth operation of systems and networks.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills">
+                <div class="skill">Networking</div>
+                <div class="skill">Hardware Troubleshooting</div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Project / Experience</h2>
+            <div class="project">
+                <h3>MCC Oras Web-Based System</h3>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <ul class="contact">
+                <li>Email: <a href="mailto:santillanjerow@gmail.com">santillanjerow@gmail.com</a></li>
+                <li>Phone: +63 920 242 0520</li>
+                <li>GitHub: <a href="https://github.com/santillanjerow-bit" target="_blank">github.com/santillanjerow-bit</a></li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 Jerow Santillan
+    </footer>
+</body>
+</html>
